@@ -2,9 +2,12 @@
   "version": 1,
   "accounts": [
     8347464483,
-    9225219554
+    9225219554,
+    9340416626
   ],
-  "groups": [],
+  "groups": [
+    284771548,
+  ],
   "blocked": [],
   "message": "This Asha ClubKit copy is not licensed. Contact Asha Studio to get a license."
 }
